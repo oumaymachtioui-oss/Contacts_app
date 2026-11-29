@@ -1,0 +1,133 @@
+{
+  "@@locale": "fr",
+  "appTitle": "Mon Répertoire",
+  "appSubtitle": "Gérez vos contacts facilement",
+  "loginTitle": "Connexion",
+  "signupTitle": "Créer un compte",
+  "email": "Email",
+  "emailRequired": "Veuillez saisir votre email",
+  "invalidEmail": "Email invalide",
+  "password": "Mot de passe",
+  "passwordRequired": "Veuillez saisir votre mot de passe",
+  "passwordMinLength": "Minimum 6 caractères",
+  "forgotPassword": "Mot de passe oublié ?",
+  "cancel": "Annuler",
+  "send": "Envoyer",
+  "recoveryInstructions": "Si ce compte existe, les instructions de récupération ont été préparées.",
+  "noAccount": "Pas encore de compte ?",
+  "signUp": "S'inscrire",
+  "firstName": "Prénom",
+  "firstNameRequired": "Veuillez saisir votre prénom",
+  "lastName": "Nom",
+  "lastNameRequired": "Veuillez saisir votre nom",
+  "phone": "Téléphone",
+  "phoneRequired": "Veuillez saisir votre numéro de téléphone",
+  "confirmPassword": "Confirmer le mot de passe",
+  "passwordsMismatch": "Les mots de passe ne correspondent pas",
+  "alreadyAccount": "Déjà un compte ? Se connecter",
+  "welcomeNewAccount": "Bienvenue {name} ! Compte créé.",
+  "@welcomeNewAccount": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "registrationLoginFailed": "Compte créé, mais connexion automatique impossible : {message}",
+  "@registrationLoginFailed": {
+    "placeholders": {
+      "message": {
+        "type": "String"
+      }
+    }
+  },
+  "contactsHeading": "Mon Répertoire",
+  "searchContacts": "Rechercher un contact...",
+  "contactsCount": "Mes contacts ({count})",
+  "@contactsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "noContacts": "Aucun contact trouvé",
+  "addContact": "Ajouter un contact",
+  "editContact": "Modifier un contact",
+  "selectPhoto": "Ajouter une photo",
+  "removePhoto": "Supprimer la photo",
+  "contactDetails": "Détails du contact",
+  "save": "Enregistrer",
+  "deleteContactTitle": "Supprimer ce contact ?",
+  "contactWillBeDeleted": "{name} sera supprimé.",
+  "@contactWillBeDeleted": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "delete": "Supprimer",
+  "edit": "Modifier",
+  "viewDetails": "Voir les détails",
+  "logout": "Se déconnecter",
+  "requiredField": "{field} obligatoire",
+  "@requiredField": {
+    "placeholders": {
+      "field": {
+        "type": "String"
+      }
+    }
+  },
+  "detailName": "Nom",
+  "detailPhone": "Téléphone",
+  "detailEmail": "Email",
+  "favoritesOnly": "Favoris uniquement",
+  "sortContacts": "Trier les contacts",
+  "sortByName": "Par nom",
+  "newestFirst": "Ajoutés récemment",
+  "oldestFirst": "Ajoutés anciennement",
+  "markFavorite": "Ajouter aux favoris",
+  "removeFavorite": "Retirer des favoris",
+  "offlineMode": "Mode hors ligne : les modifications seront synchronisées au retour du réseau.",
+  "pendingChanges": "{count} modification(s) en attente de synchronisation",
+  "@pendingChanges": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "contactAccessibleLabel": "{name}, téléphone {phone}",
+  "@contactAccessibleLabel": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "phone": {
+        "type": "String"
+      }
+    }
+  },
+  "callContact": "Appeler",
+  "smsContact": "Envoyer un SMS",
+  "cannotOpenPhoneApp": "Aucune application ne peut ouvrir cette action.",
+  "importCsv": "Importer un CSV",
+  "exportCsv": "Exporter en CSV",
+  "csvHeaderError": "Le fichier CSV doit contenir les colonnes nom, prenom et telephone.",
+  "csvImportSummary": "Importés : {imported} · doublons ignorés : {duplicates} · lignes invalides : {invalid}",
+  "@csvImportSummary": {
+    "placeholders": {
+      "imported": {
+        "type": "int"
+      },
+      "duplicates": {
+        "type": "int"
+      },
+      "invalid": {
+        "type": "int"
+      }
+    }
+  },
+  "csvExportSaved": "Le fichier CSV a été exporté."
+}

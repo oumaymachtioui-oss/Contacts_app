@@ -1,0 +1,133 @@
+{
+  "@@locale": "ar",
+  "appTitle": "دليل جهات الاتصال",
+  "appSubtitle": "أدِر جهات اتصالك بسهولة",
+  "loginTitle": "تسجيل الدخول",
+  "signupTitle": "إنشاء حساب",
+  "email": "البريد الإلكتروني",
+  "emailRequired": "يرجى إدخال بريدك الإلكتروني",
+  "invalidEmail": "البريد الإلكتروني غير صالح",
+  "password": "كلمة المرور",
+  "passwordRequired": "يرجى إدخال كلمة المرور",
+  "passwordMinLength": "يجب ألا تقل كلمة المرور عن 6 أحرف",
+  "forgotPassword": "هل نسيت كلمة المرور؟",
+  "cancel": "إلغاء",
+  "send": "إرسال",
+  "recoveryInstructions": "إذا كان الحساب موجودًا، فقد تم إعداد تعليمات الاسترداد.",
+  "noAccount": "ليس لديك حساب؟",
+  "signUp": "إنشاء حساب",
+  "firstName": "الاسم الأول",
+  "firstNameRequired": "يرجى إدخال الاسم الأول",
+  "lastName": "اسم العائلة",
+  "lastNameRequired": "يرجى إدخال اسم العائلة",
+  "phone": "الهاتف",
+  "phoneRequired": "يرجى إدخال رقم الهاتف",
+  "confirmPassword": "تأكيد كلمة المرور",
+  "passwordsMismatch": "كلمتا المرور غير متطابقتين",
+  "alreadyAccount": "لديك حساب بالفعل؟ سجّل الدخول",
+  "welcomeNewAccount": "مرحبًا {name}! تم إنشاء الحساب.",
+  "@welcomeNewAccount": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "registrationLoginFailed": "تم إنشاء الحساب، لكن تعذّر تسجيل الدخول تلقائيًا: {message}",
+  "@registrationLoginFailed": {
+    "placeholders": {
+      "message": {
+        "type": "String"
+      }
+    }
+  },
+  "contactsHeading": "دليل جهات الاتصال",
+  "searchContacts": "ابحث عن جهة اتصال...",
+  "contactsCount": "جهات الاتصال ({count})",
+  "@contactsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "noContacts": "لم يتم العثور على جهات اتصال",
+  "addContact": "إضافة جهة اتصال",
+  "editContact": "تعديل جهة الاتصال",
+  "selectPhoto": "إضافة صورة",
+  "removePhoto": "حذف الصورة",
+  "contactDetails": "تفاصيل جهة الاتصال",
+  "save": "حفظ",
+  "deleteContactTitle": "هل تريد حذف جهة الاتصال هذه؟",
+  "contactWillBeDeleted": "سيتم حذف {name}.",
+  "@contactWillBeDeleted": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "delete": "حذف",
+  "edit": "تعديل",
+  "viewDetails": "عرض التفاصيل",
+  "logout": "تسجيل الخروج",
+  "requiredField": "حقل {field} مطلوب",
+  "@requiredField": {
+    "placeholders": {
+      "field": {
+        "type": "String"
+      }
+    }
+  },
+  "detailName": "الاسم",
+  "detailPhone": "الهاتف",
+  "detailEmail": "البريد الإلكتروني",
+  "favoritesOnly": "المفضلة فقط",
+  "sortContacts": "ترتيب جهات الاتصال",
+  "sortByName": "حسب الاسم",
+  "newestFirst": "الأحدث أولاً",
+  "oldestFirst": "الأقدم أولاً",
+  "markFavorite": "إضافة إلى المفضلة",
+  "removeFavorite": "إزالة من المفضلة",
+  "offlineMode": "وضع عدم الاتصال: ستتم مزامنة التغييرات عند عودة الشبكة.",
+  "pendingChanges": "تغييرات معلقة للمزامنة: {count}",
+  "@pendingChanges": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "contactAccessibleLabel": "{name}، الهاتف {phone}",
+  "@contactAccessibleLabel": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "phone": {
+        "type": "String"
+      }
+    }
+  },
+  "callContact": "اتصال",
+  "smsContact": "إرسال رسالة نصية",
+  "cannotOpenPhoneApp": "لا يوجد تطبيق لفتح هذا الإجراء.",
+  "importCsv": "استيراد CSV",
+  "exportCsv": "تصدير إلى CSV",
+  "csvHeaderError": "يجب أن يحتوي ملف CSV على أعمدة nom وprenom وtelephone.",
+  "csvImportSummary": "تم الاستيراد: {imported} · تم تجاهل المكرر: {duplicates} · الصفوف غير الصالحة: {invalid}",
+  "@csvImportSummary": {
+    "placeholders": {
+      "imported": {
+        "type": "int"
+      },
+      "duplicates": {
+        "type": "int"
+      },
+      "invalid": {
+        "type": "int"
+      }
+    }
+  },
+  "csvExportSaved": "تم تصدير ملف CSV."
+}
