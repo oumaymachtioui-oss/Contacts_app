@@ -14,9 +14,9 @@ py -m venv backend\.venv
 python -m pip install -r backend\requirements.txt
 $env:JWT_SECRET = python -c "import secrets; print(secrets.token_urlsafe(32))"
 python -m uvicorn backend.main:app --reload --host 0.0.0.0 --port 8000
-Laissez cette fenêtre ouverte. L’API est accessible sur http://localhost:8000/docs.
 ```
 
+Laissez cette fenêtre ouverte pour garder le serveur actif.
 Le fichier SQLite `backend\contacts.db` est créé au premier démarrage. La
 documentation interactive de l’API est disponible à
 `http://localhost:8000/docs`. Gardez `JWT_SECRET` privé et utilisez HTTPS et
